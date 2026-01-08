@@ -9,6 +9,34 @@
 			<key>orderHint</key>
 			<integer>0</integer>
 		</dict>
+		<key>CommentsListAppTests.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
+		<key>CommentsListAppUITests.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>2</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>5947EA992F0EB65700CA7965</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>5947EAA62F0EB65900CA7965</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>5947EAB02F0EB65900CA7965</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
 	</dict>
 </dict>
 </plist>
